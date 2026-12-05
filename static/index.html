@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ethicly Campaign Chat (demo)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ethicly Campaign Chat <span class="tag">demo</span></h1>
+    <p class="note">Publishers and prices are fictional sample data.</p>
+  </header>
+
+  <main>
+    <section class="chat">
+      <div id="log" aria-live="polite">
+        <div class="msg assistant" dir="auto">Hi! Tell me about your campaign: where your readers are, what you sell, and your budget. You can write in English or Arabic.</div>
+      </div>
+      <form id="form">
+        <input id="input" type="text" dir="auto" autocomplete="off"
+               placeholder="e.g. I sell embroidery, I want readers in the UK and Germany, budget $500">
+        <button type="submit" id="send">Send</button>
+      </form>
+    </section>
+
+    <aside class="summary">
+      <h2>Campaign draft</h2>
+      <dl>
+        <dt>Countries</dt><dd id="countries">—</dd>
+        <dt>Publishers</dt><dd id="publishers">—</dd>
+        <dt>Budget (USD)</dt><dd id="budget">—</dd>
+      </dl>
+      <button id="confirm" disabled>Confirm</button>
+      <p class="hint">Only you can submit. The assistant can't.</p>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

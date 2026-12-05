@@ -1,0 +1,18 @@
+{
+  "countries": {"GB": "United Kingdom", "DE": "Germany", "US": "United States",
+                "FR": "France", "NL": "Netherlands", "PS": "Palestine"},
+  "publishers": [
+    {"id": "pub_indie_news", "name": "Indie News Weekly (fictional)",
+     "topics": ["news", "politics"], "countries": ["GB", "US"], "cpm_usd": 4.0},
+    {"id": "pub_craft_mag", "name": "Handmade & Heritage (fictional)",
+     "topics": ["culture", "crafts", "fashion"], "countries": ["GB", "DE", "FR"], "cpm_usd": 3.0},
+    {"id": "pub_newtab", "name": "New Tab Extension (fictional)",
+     "topics": ["general"], "countries": ["US", "GB", "DE", "NL", "FR", "PS"], "cpm_usd": 2.0},
+    {"id": "pub_green_living", "name": "Green Living Journal (fictional)",
+     "topics": ["environment", "lifestyle", "food"], "countries": ["DE", "NL", "FR"], "cpm_usd": 3.5},
+    {"id": "pub_tech_ethics", "name": "Open Tech Review (fictional)",
+     "topics": ["technology", "science"], "countries": ["US", "GB", "NL"], "cpm_usd": 5.0},
+    {"id": "pub_arab_voices", "name": "Arab Voices Magazine (fictional)",
+     "topics": ["culture", "news", "crafts"], "countries": ["PS", "GB", "DE", "FR"], "cpm_usd": 2.5}
+  ]
+}
